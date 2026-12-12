@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
   <title>Ludo Royal | Classic 57 Cells | Extra Turn on Home | Right Turn</title>
   <!-- Google AdSense Code (provided by user, without data-ad-slot) -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6733568462851001"
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9770610643444805"
      crossorigin="anonymous"></script>
   <style>
     * {
@@ -41,29 +41,6 @@
       gap: 20px;
       width: 100%;
       max-width: 1000px;
-    }
-
-    /* Ad Containers */
-    .ad-container {
-      width: 100%;
-      background: rgba(0,0,0,0.05);
-      border-radius: 24px;
-      padding: 6px 0;
-      text-align: center;
-      backdrop-filter: blur(4px);
-      min-height: 100px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-    .ad-top { margin-bottom: 6px; }
-    .ad-bottom { margin-top: 6px; }
-    .adsbygoogle {
-      display: block;
-      width: 100%;
-      max-width: 728px;
-      margin: 0 auto;
-      border-radius: 16px;
     }
 
     /* Info & How to Play panel */
@@ -330,6 +307,8 @@
   </style>
 </head>
 <body>
+<div class="game-wrapper">
+  <!-- TOP AD REMOVED -->
 
   <div class="info-panel">
     <div class="turn-indicator" id="turnIndicator">🔴 RED TURN</div>
@@ -340,6 +319,9 @@
   </div>
 
   <div class="board" id="board"></div>
+
+  <!-- BOTTOM AD REMOVED -->
+</div>
 
 <!-- How to Play Modal -->
 <div id="howToModal" class="modal">
@@ -778,15 +760,8 @@
     updateTurnUI();
     repositionAllTokensGrouped();
     
-    // initialize ads (push both ad units after load)
-    if(window.adsbygoogle && typeof window.adsbygoogle.push === 'function'){
-      try { (adsbygoogle = window.adsbygoogle || []).push({}); } catch(e){}
-      try { (adsbygoogle = window.adsbygoogle || []).push({}); } catch(e){}
-    } else {
-      setTimeout(()=>{
-        if(window.adsbygoogle) { (adsbygoogle = window.adsbygoogle || []).push({}); (adsbygoogle = window.adsbygoogle || []).push({}); }
-      }, 200);
-    }
+    // initialize ads (push both ad units after load) - removed as ad containers are gone
+    // but we keep the adsense script loaded in head if needed later.
   })();
 </script>
 </body>
