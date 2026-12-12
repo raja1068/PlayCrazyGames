@@ -250,8 +250,7 @@ Once installed as an app, PlayCrazyGames works **COMPLETELY OFFLINE**:
 ```html
 <ins class="adsbygoogle"
     style="display:block"
-    data-ad-client="ca-pub-9770610643444805"
-    data-ad-slot="4587389292"
+    data-ad-client="ca-pub-6733568462851001"
     data-ad-format="auto"
     data-full-width-responsive="true"></ins>
 
@@ -442,7 +441,7 @@ Planned v3.0.0
 📄 License
 MIT License - Free for personal and commercial use
 
-Copyright (c) 2024 PlayCrazyGames
+Copyright (c) 2026 PlayCrazyGames
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files, to deal in the Software
